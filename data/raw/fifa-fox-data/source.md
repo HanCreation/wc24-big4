@@ -1,0 +1,1 @@
+Source: live FOX Sports World Cup 2026 statistics tables on July 14, 2026.

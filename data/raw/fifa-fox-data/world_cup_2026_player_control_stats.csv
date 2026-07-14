@@ -1,0 +1,84 @@
+﻿player,games,starts,minutes,crosses,successful_crosses,cross_pct,passes_completed,pass_pct,long_passes_completed,long_pass_pct,dribbles_completed,lost_possession,country_code,country,player_name
+Rodri ESP,6,6,537,9,0,0.0,544,0.956,20,0.8,0,5,ESP,Spain,Rodri
+Pau Cubarsi ESP,6,6,540,6,0,0.0,497,0.965,9,0.643,0,1,ESP,Spain,Pau Cubarsi
+Aymeric Laporte ESP,6,6,540,2,0,0.0,428,0.939,10,0.455,0,2,ESP,Spain,Aymeric Laporte
+Manuel Akanji SUI,6,6,600,3,0,,415,0.943,18,0.581,0,2,SUI,Switzerland,Manuel Akanji
+Granit Xhaka SUI,6,6,600,3,1,0.167,398,0.909,13,0.565,2,7,SUI,Switzerland,Granit Xhaka
+Ezri Konsa ENG,6,6,539,0,0,0.0,393,0.968,4,0.5,0,2,ENG,England,Ezri Konsa
+Nico Elvedi SUI,6,6,600,4,0,,391,0.938,7,0.333,1,2,SUI,Switzerland,Nico Elvedi
+Gabriel Magalhaes BRA,5,5,450,3,2,0.5,381,0.969,2,0.333,0,2,BRA,Brazil,Gabriel Magalhaes
+Leandro Paredes ARG,5,3,336,2,1,0.5,381,0.943,7,0.438,0,3,ARG,Argentina,Leandro Paredes
+Achraf Hakimi MAR,6,6,570,14,13,0.317,380,0.927,2,0.286,3,29,MAR,Morocco,Achraf Hakimi
+Neil El Aynaoui MAR,6,6,563,2,0,,372,0.937,1,0.111,1,13,MAR,Morocco,Neil El Aynaoui
+Vitinha POR,5,5,381,1,0,0.0,363,0.96,6,0.6,2,6,POR,Portugal,Vitinha
+Marquinhos BRA,5,5,450,1,1,1.0,363,0.963,12,0.6,0,4,BRA,Brazil,Marquinhos
+Jonathan Tah GER,4,4,372,2,0,0.0,361,0.97,4,0.667,0,5,GER,Germany,Jonathan Tah
+Lisandro Martinez ARG,5,5,510,3,0,0.0,359,0.935,9,0.409,1,4,ARG,Argentina,Lisandro Martinez
+Marc Guehi ENG,6,5,484,1,0,0.0,355,0.978,14,0.778,0,1,ENG,England,Marc Guehi
+Brandon Mechele BEL,6,6,570,3,0,,350,0.949,10,0.5,0,0,BEL,Belgium,Brandon Mechele
+Aissa Mandi ALG,4,4,360,1,0,,349,0.948,6,0.375,0,0,ALG,Algeria,Aissa Mandi
+Ramy Bensebaini ALG,4,4,360,0,0,0.0,347,0.943,6,0.333,1,1,ALG,Algeria,Ramy Bensebaini
+Enzo Fernandez ARG,5,5,480,2,2,0.4,345,0.94,6,0.667,2,12,ARG,Argentina,Enzo Fernandez
+Dayot Upamecano FRA,6,6,526,3,0,,341,0.945,8,0.571,1,1,FRA,France,Dayot Upamecano
+Elliot Anderson ENG,6,6,532,5,5,0.556,333,0.91,11,0.524,0,11,ENG,England,Elliot Anderson
+Sander Berge NOR,5,5,480,1,0,0.0,327,0.953,4,0.8,0,5,NOR,Norway,Sander Berge
+Alexis Mac Allister ARG,6,5,540,4,0,0.0,326,0.939,2,0.667,0,10,ARG,Argentina,Alexis Mac Allister
+Pedri ESP,6,5,432,7,6,0.375,321,0.892,7,0.538,2,22,ESP,Spain,Pedri
+Lionel Messi ARG,6,5,531,21,18,0.439,215,0.837,6,0.4,8,33,ARG,Argentina,Lionel Messi
+Kylian Mbappe FRA,6,6,519,18,0,0.0,158,0.878,3,0.75,6,28,FRA,France,Kylian Mbappe
+Leandro Trossard BEL,6,6,510,17,2,0.222,156,0.848,6,0.5,1,21,BEL,Belgium,Leandro Trossard
+Ousmane Dembele FRA,6,6,462,16,5,0.167,187,0.824,2,0.286,2,16,FRA,France,Ousmane Dembele
+Mohamed Salah EGY,5,5,428,15,4,0.25,110,0.866,2,0.333,5,20,EGY,Egypt,Mohamed Salah
+Michael Olise FRA,6,6,488,14,4,0.2,260,0.872,6,0.353,4,29,FRA,France,Michael Olise
+Stephen Eustaquio CAN,5,4,393,13,18,0.375,230,0.888,7,0.467,3,7,CAN,Canada,Stephen Eustaquio
+Roberto Alvarado MEX,5,5,430,13,11,0.306,154,0.824,1,0.1,3,8,MEX,Mexico,Roberto Alvarado
+Declan Rice ENG,5,5,387,12,11,0.282,185,0.925,6,0.667,0,7,ENG,England,Declan Rice
+Luis Diaz COL,5,5,480,11,1,0.111,148,0.892,1,0.333,2,25,COL,Colombia,Luis Diaz
+Sadio Mane SEN,4,4,364,11,4,0.2,108,0.871,1,0.5,4,23,SEN,Senegal,Sadio Mane
+Joshua Kimmich GER,4,4,353,10,8,0.229,312,0.951,8,0.571,0,6,GER,Germany,Joshua Kimmich
+Florian Wirtz GER,4,4,363,10,5,0.333,192,0.828,1,0.5,4,18,GER,Germany,Florian Wirtz
+Yan Diomande CIV,4,4,332,10,5,0.238,132,0.863,2,0.667,1,19,CIV,Ivory Coast,Yan Diomande
+James Rodriguez COL,5,5,317,10,7,0.318,188,0.891,7,0.538,1,11,COL,Colombia,James Rodriguez
+Desire Doue FRA,6,3,323,10,2,0.667,141,0.865,1,1.0,4,24,FRA,France,Desire Doue
+Julian Quinones MEX,5,5,414,10,2,0.5,121,0.91,3,1.0,3,22,MEX,Mexico,Julian Quinones
+Nuno Mendes POR,5,5,398,10,6,0.273,231,0.878,4,0.444,2,20,POR,Portugal,Nuno Mendes
+Ferdi Kadioglu TUR,2,2,160,9,0,0.0,151,0.921,0,0.0,0,4,TUR,Turkiye,Ferdi Kadioglu
+Lucas Paqueta BRA,4,4,236,9,1,0.143,164,0.877,5,0.417,3,10,BRA,Brazil,Lucas Paqueta
+Noni Madueke ENG,5,4,288,9,9,0.391,82,0.872,0,,1,18,ENG,England,Noni Madueke
+Bruno Guimaraes BRA,5,5,420,9,3,0.188,161,0.847,0,0.0,1,11,BRA,Brazil,Bruno Guimaraes
+Vinicius Junior BRA,5,5,441,9,4,0.286,125,0.845,0,0.0,6,29,BRA,Brazil,Vinicius Junior
+Orjan Nyland NOR,5,5,480,1,0,,120,0.645,40,0.385,0,0,NOR,Norway,Orjan Nyland
+Jordan Pickford ENG,6,6,570,1,0,,150,0.765,35,0.432,0,1,ENG,England,Jordan Pickford
+Thibaut Courtois BEL,6,6,551,0,0,,125,0.727,33,0.423,0,1,BEL,Belgium,Thibaut Courtois
+Orlando Gill PAR,5,5,480,0,0,,54,0.394,29,0.261,0,1,PAR,Paraguay,Orlando Gill
+Raul Rangel MEX,5,5,438,0,0,,115,0.782,27,0.458,0,1,MEX,Mexico,Raul Rangel
+Ronwen Williams RSA,4,4,360,0,0,,157,0.748,23,0.307,0,0,RSA,South Africa,Ronwen Williams
+Yahia Fofana CIV,4,4,360,0,0,,70,0.673,21,0.382,0,0,CIV,Ivory Coast,Yahia Fofana
+Emiliano Martinez ARG,6,6,600,0,0,,125,0.767,20,0.351,0,0,ARG,Argentina,Emiliano Martinez
+Camilo Vargas COL,5,5,480,1,0,,129,0.772,20,0.345,0,1,COL,Colombia,Camilo Vargas
+Vozinha CPV,4,4,390,0,0,,104,0.698,18,0.295,2,0,CPV,Cape Verde,Vozinha
+Max Crocombe NZL,3,3,270,1,0,,63,0.708,17,0.395,0,1,NZL,New Zealand,Max Crocombe
+Unai Simon ESP,6,6,540,0,0,,166,0.86,16,0.4,0,0,ESP,Spain,Unai Simon
+Davinson Sanchez COL,5,5,480,5,0,,305,0.894,16,0.356,1,1,COL,Colombia,Davinson Sanchez
+Angus Gunn SCO,3,3,270,0,0,,79,0.712,15,0.333,0,0,SCO,SCO,Angus Gunn
+Gregor Kobel SUI,6,6,600,0,0,,157,0.755,15,0.227,0,0,SUI,Switzerland,Gregor Kobel
+Dominik Livakovic CRO,4,4,360,0,0,,83,0.722,14,0.318,0,0,CRO,Croatia,Dominik Livakovic
+Maxime Crepeau CAN,5,5,450,0,0,,80,0.762,14,0.359,0,0,CAN,Canada,Maxime Crepeau
+Johny Placide HAI,3,3,270,0,0,,54,0.667,14,0.35,0,3,HAI,Haiti,Johny Placide
+Jhon Lucumi COL,5,5,479,1,0,,252,0.933,13,0.448,0,0,COL,Colombia,Jhon Lucumi
+Lee Kang-in KOR,3,3,270,6,5,0.238,124,0.905,12,0.667,6,11,KOR,South Korea,Lee Kang-in
+Moussa Niakhate SEN,4,4,390,1,1,0.5,254,0.927,12,0.632,0,2,SEN,Senegal,Moussa Niakhate
+Lamine Yamal ESP,6,5,406,4,7,0.194,155,0.866,2,0.667,7,36,ESP,Spain,Lamine Yamal
+Julio Enciso PAR,5,5,389,6,5,0.625,50,0.781,0,0.0,4,32,PAR,Paraguay,Julio Enciso
+Jonathan David CAN,5,5,421,3,0,0.0,83,0.79,1,0.5,0,28,CAN,Canada,Jonathan David
+Brahim Diaz MAR,6,6,462,7,1,0.111,146,0.901,2,0.5,5,28,MAR,Morocco,Brahim Diaz
+Dan Ndoye SUI,6,5,411,4,2,0.182,81,0.871,0,,0,27,SUI,Switzerland,Dan Ndoye
+Ibrahim Maza ALG,4,4,352,3,1,0.25,103,0.831,2,0.333,6,26,ALG,Algeria,Ibrahim Maza
+Anthony Gordon ENG,5,4,328,6,3,0.375,81,0.89,0,0.0,1,24,ENG,England,Anthony Gordon
+Tajon Buchanan CAN,5,5,380,3,3,0.176,79,0.832,0,,4,24,CAN,Canada,Tajon Buchanan
+Jamal Musiala GER,4,3,272,5,0,0.0,78,0.813,0,,6,23,GER,Germany,Jamal Musiala
+Jude Bellingham ENG,6,6,515,6,1,0.111,158,0.859,3,0.375,7,22,ENG,England,Jude Bellingham
+Malik Tillman USA,5,4,357,6,5,0.294,119,0.838,1,0.167,1,22,USA,United States,Malik Tillman
+Gonzalo Plata ECU,4,4,360,6,4,0.308,112,0.842,0,0.0,5,22,ECU,Ecuador,Gonzalo Plata
+Jeremy Doku BEL,5,4,312,3,1,0.125,79,0.823,0,,3,21,BEL,Belgium,Jeremy Doku
+Leroy Sane GER,4,4,328,4,2,0.154,151,0.868,0,,1,21,GER,Germany,Leroy Sane

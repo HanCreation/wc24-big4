@@ -1,0 +1,239 @@
+{"kind":"deck","id":"pr/65oco9","name":"Deck"}
+{"kind":"layout","layoutId":"1017c21e-b8d8-46ab-9eb3-d8162f63e090","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"32aa436e-3471-4223-8529-f8f2b0aabd0d","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/2rlm03","slide":1,"title":"DATA REPORT","textShapes":6}
+{"kind":"shape","id":"sh/sv6lkjud","slide":1,"bbox":[0,0,18,720]}
+{"kind":"textbox","id":"sh/rudkreds","slide":1,"text":"DATA REPORT","textPreview":"DATA REPORT","textChars":11,"textLines":1,"bbox":[70,76,360,24]}
+{"kind":"textbox","id":"sh/qt43i9c7","slide":1,"text":"2026 World Cup\nSemifinal Preview","textPreview":"2026 World Cup | Semifinal Preview","textChars":32,"textLines":2,"bbox":[70,126,520,190]}
+{"kind":"textbox","id":"sh/5sv2p4vm","slide":1,"text":"France • Spain • England • Argentina","textPreview":"France • Spain • England • Argentina","textChars":36,"textLines":1,"bbox":[72,344,500,36]}
+{"kind":"shape","id":"sh/4rmlgzuh","slide":1,"bbox":[72,414,118,5]}
+{"kind":"textbox","id":"sh/3qdknudw","slide":1,"text":"A concise view of team balance, knockout workload, scoring timing, and the players shaping both ties.","textPreview":"A concise view of team balance, knockout workload, scoring timing, and the players shaping both ties.","textChars":101,"textLines":1,"bbox":[72,446,470,118]}
+{"kind":"textbox","id":"sh/ip43epcb","slide":1,"text":"Analysis by Hans","textPreview":"Analysis by Hans","textChars":16,"textLines":1,"bbox":[72,634,300,28]}
+{"kind":"shape","id":"sh/hov2lkvq","slide":1,"bbox":[620,0,660,720]}
+{"kind":"textbox","id":"sh/6lwfud4j","slide":1,"text":"01 / 12","textPreview":"01 / 12","textChars":7,"textLines":1,"bbox":[1130,42,80,24]}
+{"kind":"image","id":"im/hc7ixsva","slide":1,"name":"","geometry":"rect","alt":"World Cup 2026 knockout bracket focused on the semifinals","bbox":[632,0,648,720]}
+{"kind":"notes","id":"nt/2rlm03","slide":1,"text":""}
+{"kind":"slide","id":"sl/6nffad","slide":2,"title":"THE FINAL FOUR","textShapes":8}
+{"kind":"textbox","id":"sh/tsf65o36","slide":2,"text":"THE FINAL FOUR","textPreview":"THE FINAL FOUR","textChars":14,"textLines":1,"bbox":[64,42,620,24]}
+{"kind":"textbox","id":"sh/m54nu9kf","slide":2,"text":"Four top-ranked teams. Two very different semifinals.","textPreview":"Four top-ranked teams. Two very different semifinals.","textChars":53,"textLines":1,"bbox":[64,76,1040,80]}
+{"kind":"shape","id":"sh/76d43el0","slide":2,"bbox":[64,162,790,460]}
+{"kind":"shape","id":"sh/hwf69832","slide":2,"bbox":[904,180,6,384]}
+{"kind":"textbox","id":"sh/utonytkb","slide":2,"text":"France vs Spain","textPreview":"France vs Spain","textChars":15,"textLines":1,"bbox":[934,182,280,36]}
+{"kind":"textbox","id":"sh/vuxo7ylw","slide":2,"text":"Two elite chance-control teams. Finishing and one defensive mistake could separate them.","textPreview":"Two elite chance-control teams. Finishing and one defensive mistake could separate them.","textChars":88,"textLines":1,"bbox":[934,230,270,104]}
+{"kind":"shape","id":"sh/czm54z2d","slide":2,"bbox":[934,358,250,1]}
+{"kind":"textbox","id":"sh/x0vmx43y","slide":2,"text":"England vs Argentina","textPreview":"England vs Argentina","textChars":20,"textLines":1,"bbox":[934,384,280,36]}
+{"kind":"textbox","id":"sh/pgbqdknq","slide":2,"text":"A more open matchup. Argentina enters with the stronger attacking and xG profile.","textPreview":"A more open matchup. Argentina enters with the stronger attacking and xG profile.","textChars":81,"textLines":1,"bbox":[934,432,270,104]}
+{"kind":"shape","id":"sh/of29kfm5","slide":2,"bbox":[64,675,1152,1]}
+{"kind":"textbox","id":"sh/net8ba5k","slide":2,"text":"Context: completed knockout path through the quarter-finals","textPreview":"Context: completed knockout path through the quarter-finals","textChars":59,"textLines":1,"bbox":[64,685,900,18]}
+{"kind":"textbox","id":"sh/2dkri5oz","slide":2,"text":"02 / 12","textPreview":"02 / 12","textChars":7,"textLines":1,"bbox":[1130,42,80,24]}
+{"kind":"image","id":"im/dsjut8z2","slide":2,"name":"","geometry":"rect","alt":"World Cup 2026 knockout bracket showing France versus Spain and England versus Argentina","bbox":[78,174,762,436]}
+{"kind":"notes","id":"nt/6nffad","slide":2,"text":""}
+{"kind":"slide","id":"sl/ar208b","slide":3,"title":"PERFORMANCE OVERVIEW","textShapes":12}
+{"kind":"textbox","id":"sh/j6twbmd8","slide":3,"text":"PERFORMANCE OVERVIEW","textPreview":"PERFORMANCE OVERVIEW","textChars":20,"textLines":1,"bbox":[64,42,620,24]}
+{"kind":"textbox","id":"sh/472x4ret","slide":3,"text":"France owns the strongest two-way scoreline profile.","textPreview":"France owns the strongest two-way scoreline profile.","textChars":52,"textLines":1,"bbox":[64,76,980,80]}
+{"kind":"shape","id":"sh/58bedwve","slide":3,"bbox":[64,160,816,470]}
+{"kind":"shape","id":"sh/v29w72dc","slide":3,"bbox":[920,170,6,432]}
+{"kind":"textbox","id":"sh/w32x07eh","slide":3,"text":"16–2","textPreview":"16–2","textChars":4,"textLines":1,"bbox":[950,176,250,54]}
+{"kind":"textbox","id":"sh/h4be9cv2","slide":3,"text":"France\ngoals scored – conceded","textPreview":"France | goals scored – conceded","textChars":30,"textLines":2,"bbox":[950,230,250,48]}
+{"kind":"textbox","id":"sh/md0vuxwf","slide":3,"text":"10–1","textPreview":"10–1","textChars":4,"textLines":1,"bbox":[950,306,250,54]}
+{"kind":"textbox","id":"sh/7e9w32d0","slide":3,"text":"Spain\ngoals scored – conceded","textPreview":"Spain | goals scored – conceded","textChars":29,"textLines":2,"bbox":[950,360,250,48]}
+{"kind":"textbox","id":"sh/jet832p0","slide":3,"text":"16–6","textPreview":"16–6","textChars":4,"textLines":1,"bbox":[950,436,250,54]}
+{"kind":"textbox","id":"sh/idk7ahof","slide":3,"text":"Argentina\ngoals scored – conceded","textPreview":"Argentina | goals scored – conceded","textChars":33,"textLines":2,"bbox":[950,490,250,48]}
+{"kind":"textbox","id":"sh/5gvq5c76","slide":3,"text":"England: 13–6","textPreview":"England: 13–6","textChars":13,"textLines":1,"bbox":[950,572,240,28]}
+{"kind":"textbox","id":"sh/kf2pc76l","slide":3,"text":"France controls through output; Spain controls through suppression.","textPreview":"France controls through output; Spain controls through suppression.","textChars":67,"textLines":1,"bbox":[950,612,250,44]}
+{"kind":"shape","id":"sh/7id87mpw","slide":3,"bbox":[64,675,1152,1]}
+{"kind":"textbox","id":"sh/6h47ehob","slide":3,"text":"Seven matches per team • Goals scored and conceded","textPreview":"Seven matches per team • Goals scored and conceded","textChars":50,"textLines":1,"bbox":[64,685,900,18]}
+{"kind":"textbox","id":"sh/t4vq9w72","slide":3,"text":"03 / 12","textPreview":"03 / 12","textChars":7,"textLines":1,"bbox":[1130,42,80,24]}
+{"kind":"image","id":"im/3e1svmdo","slide":3,"name":"","geometry":"rect","alt":"Goals scored and conceded by the four World Cup semifinalists","bbox":[78,174,788,442]}
+{"kind":"notes","id":"nt/ar208b","slide":3,"text":""}
+{"kind":"slide","id":"sl/kynl1k","slide":4,"title":"CHANCE QUALITY","textShapes":15}
+{"kind":"textbox","id":"sh/czaxgryp","slide":4,"text":"CHANCE QUALITY","textPreview":"CHANCE QUALITY","textChars":14,"textLines":1,"bbox":[64,42,620,24]}
+{"kind":"textbox","id":"sh/ry1wn6h4","slide":4,"text":"All four are elite; England sits closest to the danger line.","textPreview":"All four are elite; England sits closest to the danger line.","textChars":60,"textLines":1,"bbox":[64,76,1030,80]}
+{"kind":"shape","id":"sh/qxsve1gj","slide":4,"bbox":[64,160,844,472]}
+{"kind":"textbox","id":"sh/0nuxkbyl","slide":4,"text":"AVG xG FOR / AGAINST","textPreview":"AVG xG FOR / AGAINST","textChars":20,"textLines":1,"bbox":[946,174,270,24]}
+{"kind":"shape","id":"sh/zmlwr6h0","slide":4,"bbox":[946,223,8,42]}
+{"kind":"textbox","id":"sh/elcfi1gf","slide":4,"text":"France","textPreview":"France","textChars":6,"textLines":1,"bbox":[970,218,118,28]}
+{"kind":"textbox","id":"sh/9snexgz2","slide":4,"text":"1.95 / 0.56","textPreview":"1.95 / 0.56","textChars":11,"textLines":1,"bbox":[1088,218,120,28]}
+{"kind":"shape","id":"sh/oruxobyx","slide":4,"bbox":[946,295,8,42]}
+{"kind":"textbox","id":"sh/ypkna10j","slide":4,"text":"Spain","textPreview":"Spain","textChars":5,"textLines":1,"bbox":[970,290,118,28]}
+{"kind":"textbox","id":"sh/zqt436h4","slide":4,"text":"1.91 / 0.39","textPreview":"1.91 / 0.39","textChars":11,"textLines":1,"bbox":[1088,290,120,28]}
+{"kind":"shape","id":"sh/0r25cbip","slide":4,"bbox":[946,367,8,42]}
+{"kind":"textbox","id":"sh/lsvm5gza","slide":4,"text":"Argentina","textPreview":"Argentina","textChars":9,"textLines":1,"bbox":[970,362,118,28]}
+{"kind":"textbox","id":"sh/mt4nelgv","slide":4,"text":"1.83 / 0.61","textPreview":"1.83 / 0.61","textChars":11,"textLines":1,"bbox":[1088,362,120,28]}
+{"kind":"shape","id":"sh/7ud47qhg","slide":4,"bbox":[946,439,8,42]}
+{"kind":"textbox","id":"sh/8vm5gby1","slide":4,"text":"England","textPreview":"England","textChars":7,"textLines":1,"bbox":[970,434,118,28]}
+{"kind":"textbox","id":"sh/9wvm9gz6","slide":4,"text":"1.43 / 0.95","textPreview":"1.43 / 0.95","textChars":11,"textLines":1,"bbox":[1088,434,120,28]}
+{"kind":"textbox","id":"sh/2x032h0r","slide":4,"text":"Every semifinalist: xG for above 1.4 and xG against below 1.0.","textPreview":"Every semifinalist: xG for above 1.4 and xG against below 1.0.","textChars":62,"textLines":1,"bbox":[946,506,260,48]}
+{"kind":"textbox","id":"sh/3y94vmhw","slide":4,"text":"Lower xG against is better. Spain protects its goal best; France produces slightly more going forward.","textPreview":"Lower xG against is better. Spain protects its goal best; France produces slightly more going forward.","textChars":102,"textLines":1,"bbox":[946,566,260,62]}
+{"kind":"shape","id":"sh/r2pk3ixo","slide":4,"bbox":[64,675,1152,1]}
+{"kind":"textbox","id":"sh/61gjadgj","slide":4,"text":"Seven-match average • Lower on the vertical axis is better","textPreview":"Seven-match average • Lower on the vertical axis is better","textChars":58,"textLines":1,"bbox":[64,685,900,18]}
+{"kind":"textbox","id":"sh/t4725sfu","slide":4,"text":"04 / 12","textPreview":"04 / 12","textChars":7,"textLines":1,"bbox":[1130,42,80,24]}
+{"kind":"image","id":"im/k36pkjq1","slide":4,"name":"","geometry":"rect","alt":"Average expected goals for versus expected goals against for all World Cup teams","bbox":[78,174,816,444]}
+{"kind":"notes","id":"nt/kynl1k","slide":4,"text":""}
+{"kind":"slide","id":"sl/6u6exg","slide":5,"title":"MATCHUP READING","textShapes":14}
+{"kind":"textbox","id":"sh/58na9gnm","slide":5,"text":"MATCHUP READING","textPreview":"MATCHUP READING","textChars":15,"textLines":1,"bbox":[64,42,620,24]}
+{"kind":"textbox","id":"sh/i5cry14b","slide":5,"text":"The numbers frame two different contests.","textPreview":"The numbers frame two different contests.","textChars":41,"textLines":1,"bbox":[64,76,900,80]}
+{"kind":"shape","id":"sh/36l8765w","slide":5,"bbox":[0,156,640,486]}
+{"kind":"shape","id":"sh/g3u9wbm5","slide":5,"bbox":[640,156,640,486]}
+{"kind":"shape","id":"sh/h43q5gnq","slide":5,"bbox":[0,156,640,8]}
+{"kind":"shape","id":"sh/u1cru14z","slide":5,"bbox":[640,156,640,8]}
+{"kind":"textbox","id":"sh/v2l8365k","slide":5,"text":"FRANCE × SPAIN","textPreview":"FRANCE × SPAIN","textChars":14,"textLines":1,"bbox":[64,198,500,24]}
+{"kind":"textbox","id":"sh/0zy98vm9","slide":5,"text":"“Attack wins you games,\ndefense wins you titles”","textPreview":"“Attack wins you games, | defense wins you titles”","textChars":48,"textLines":2,"bbox":[64,244,500,108]}
+{"kind":"textbox","id":"sh/107ah0nu","slide":5,"text":"Both suppress chances. Spain owns the lower xG against; France turns similar chance creation into more goals. One defensive error can carry a high cost.","textPreview":"Both suppress chances. Spain owns the lower xG against; France turns similar chance creation into more goals. One defensive error can car...","textChars":152,"textLines":1,"bbox":[64,382,500,120]}
+{"kind":"textbox","id":"sh/147mls7y","slide":5,"text":"Deciding signal","textPreview":"Deciding signal","textChars":15,"textLines":1,"bbox":[64,536,180,22]}
+{"kind":"textbox","id":"sh/03ylcn6d","slide":5,"text":"Who finishes the few clear chances?","textPreview":"Who finishes the few clear chances?","textChars":35,"textLines":1,"bbox":[64,570,500,36]}
+{"kind":"textbox","id":"sh/z2p4j2ps","slide":5,"text":"ENGLAND × ARGENTINA","textPreview":"ENGLAND × ARGENTINA","textChars":19,"textLines":1,"bbox":[704,198,500,24]}
+{"kind":"textbox","id":"sh/e1g3axo7","slide":5,"text":"“you kebobolan 3 gol, you cetak 4 gol,\nyou still win the game”","textPreview":"“you kebobolan 3 gol, you cetak 4 gol, | you still win the game”","textChars":62,"textLines":2,"bbox":[704,244,500,108]}
+{"kind":"textbox","id":"sh/d072hs7m","slide":5,"text":"Argentina creates more and both teams have conceded six. Their knockout path and recent extra time point to a more open, higher-scoring contest.","textPreview":"Argentina creates more and both teams have conceded six. Their knockout path and recent extra time point to a more open, higher-scoring c...","textChars":144,"textLines":1,"bbox":[704,382,500,120]}
+{"kind":"textbox","id":"sh/sfel8n6h","slide":5,"text":"Deciding signal","textPreview":"Deciding signal","textChars":15,"textLines":1,"bbox":[704,536,180,22]}
+{"kind":"textbox","id":"sh/re5kfipw","slide":5,"text":"Can England keep outperforming its chances?","textPreview":"Can England keep outperforming its chances?","textChars":43,"textLines":1,"bbox":[704,570,500,36]}
+{"kind":"shape","id":"sh/qdw36dob","slide":5,"bbox":[64,675,1152,1]}
+{"kind":"textbox","id":"sh/xwrmtc76","slide":5,"text":"Interpretation based on goals and average xG for / against","textPreview":"Interpretation based on goals and average xG for / against","textChars":58,"textLines":1,"bbox":[64,685,900,18]}
+{"kind":"textbox","id":"sh/wbilk76l","slide":5,"text":"05 / 12","textPreview":"05 / 12","textChars":7,"textLines":1,"bbox":[1130,42,80,24]}
+{"kind":"notes","id":"nt/6u6exg","slide":5,"text":""}
+{"kind":"slide","id":"sl/pomm27","slide":6,"title":"KNOCKOUT WORKLOAD","textShapes":25}
+{"kind":"textbox","id":"sh/at4rmlcj","slide":6,"text":"KNOCKOUT WORKLOAD","textPreview":"KNOCKOUT WORKLOAD","textChars":17,"textLines":1,"bbox":[64,42,620,24]}
+{"kind":"textbox","id":"sh/xwvax0vu","slide":6,"text":"Extra time raises the England–Argentina workload.","textPreview":"Extra time raises the England–Argentina workload.","textChars":49,"textLines":1,"bbox":[64,76,980,80]}
+{"kind":"textbox","id":"sh/wvm9ovup","slide":6,"text":"TEAM","textPreview":"TEAM","textChars":4,"textLines":1,"bbox":[64,178,180,22]}
+{"kind":"textbox","id":"sh/jidszad0","slide":6,"text":"MINUTES — LAST 2","textPreview":"MINUTES — LAST 2","textChars":16,"textLines":1,"bbox":[308,178,240,22]}
+{"kind":"textbox","id":"sh/ih4rq5cf","slide":6,"text":"EXTRA MINUTES","textPreview":"EXTRA MINUTES","textChars":13,"textLines":1,"bbox":[704,178,190,22]}
+{"kind":"textbox","id":"sh/5kva1kv6","slide":6,"text":"RECOVERY","textPreview":"RECOVERY","textChars":8,"textLines":1,"bbox":[1024,178,190,22]}
+{"kind":"shape","id":"sh/kjm9sful","slide":6,"bbox":[64,234,10,54]}
+{"kind":"textbox","id":"sh/7mxs3adc","slide":6,"text":"France","textPreview":"France","textChars":6,"textLines":1,"bbox":[92,234,180,42]}
+{"kind":"shape","id":"sh/6loru5cr","slide":6,"bbox":[308,246,336,20]}
+{"kind":"shape","id":"sh/wz65w3ip","slide":6,"bbox":[308,246,288,20]}
+{"kind":"textbox","id":"sh/x0f6poza","slide":6,"text":"180 min","textPreview":"180 min","textChars":7,"textLines":1,"bbox":[654,238,90,30]}
+{"kind":"textbox","id":"sh/axonut0j","slide":6,"text":"0","textPreview":"0","textChars":1,"textLines":1,"bbox":[756,234,100,38]}
+{"kind":"textbox","id":"sh/byxonyh4","slide":6,"text":"5 days","textPreview":"5 days","textChars":6,"textLines":1,"bbox":[1030,234,184,38]}
+{"kind":"shape","id":"sh/k3qp03il","slide":6,"bbox":[64,304,1150,1]}
+{"kind":"shape","id":"sh/5oz6t8z6","slide":6,"bbox":[64,330,10,54]}
+{"kind":"textbox","id":"sh/i1onyt0f","slide":6,"text":"Spain","textPreview":"Spain","textChars":5,"textLines":1,"bbox":[92,330,180,42]}
+{"kind":"shape","id":"sh/j2xoryh0","slide":6,"bbox":[308,342,336,20]}
+{"kind":"shape","id":"sh/srqp4nix","slide":6,"bbox":[308,342,288,20]}
+{"kind":"textbox","id":"sh/tsz6x8z2","slide":6,"text":"180 min","textPreview":"180 min","textChars":7,"textLines":1,"bbox":[654,334,90,30]}
+{"kind":"textbox","id":"sh/18v6h8rm","slide":6,"text":"0","textPreview":"0","textChars":1,"textLines":1,"bbox":[756,330,100,38]}
+{"kind":"textbox","id":"sh/gnm5o3a1","slide":6,"text":"4 days","textPreview":"4 days","textChars":6,"textLines":1,"bbox":[1030,330,184,38]}
+{"kind":"shape","id":"sh/fmdofy9g","slide":6,"bbox":[64,400,1150,1]}
+{"kind":"shape","id":"sh/el4nmdsv","slide":6,"bbox":[64,426,10,54]}
+{"kind":"textbox","id":"sh/pcf6lsri","slide":6,"text":"England","textPreview":"England","textChars":7,"textLines":1,"bbox":[92,426,180,42]}
+{"kind":"shape","id":"sh/ob65snax","slide":6,"bbox":[308,438,336,20]}
+{"kind":"shape","id":"sh/3axoji9c","slide":6,"bbox":[308,438,336,20]}
+{"kind":"textbox","id":"sh/294nqdsr","slide":6,"text":"210 min","textPreview":"210 min","textChars":7,"textLines":1,"bbox":[654,430,90,30]}
+{"kind":"textbox","id":"sh/5gb69ore","slide":6,"text":"+30","textPreview":"+30","textChars":3,"textLines":1,"bbox":[756,426,100,38]}
+{"kind":"textbox","id":"sh/4f25gjat","slide":6,"text":"4 days","textPreview":"4 days","textChars":6,"textLines":1,"bbox":[1030,426,184,38]}
+{"kind":"shape","id":"sh/a9gbu54f","slide":6,"bbox":[64,496,1150,1]}
+{"kind":"shape","id":"sh/bapc3al0","slide":6,"bbox":[64,522,10,54]}
+{"kind":"textbox","id":"sh/wbytwvm5","slide":6,"text":"Argentina","textPreview":"Argentina","textChars":9,"textLines":1,"bbox":[92,522,180,42]}
+{"kind":"shape","id":"sh/xc7u503q","slide":6,"bbox":[308,534,336,20]}
+{"kind":"shape","id":"sh/yd0vy54b","slide":6,"bbox":[308,534,336,20]}
+{"kind":"textbox","id":"sh/je9c7alw","slide":6,"text":"210 min","textPreview":"210 min","textChars":7,"textLines":1,"bbox":[654,526,90,30]}
+{"kind":"textbox","id":"sh/kfid0fmh","slide":6,"text":"+30","textPreview":"+30","textChars":3,"textLines":1,"bbox":[756,522,100,38]}
+{"kind":"textbox","id":"sh/lgru9k32","slide":6,"text":"3 days","textPreview":"3 days","textChars":6,"textLines":1,"bbox":[1030,522,184,38]}
+{"kind":"shape","id":"sh/ehwbml47","slide":6,"bbox":[64,592,1150,1]}
+{"kind":"textbox","id":"sh/zi5cvqls","slide":6,"text":"Argentina has the shortest recovery and joins England with 30 extra minutes across the last two matches.","textPreview":"Argentina has the shortest recovery and joins England with 30 extra minutes across the last two matches.","textChars":104,"textLines":1,"bbox":[64,622,1060,36]}
+{"kind":"shape","id":"sh/fexsj2xg","slide":6,"bbox":[64,675,1152,1]}
+{"kind":"textbox","id":"sh/edorqxwv","slide":6,"text":"Round of 16 + quarter-final workload before the semifinal","textPreview":"Round of 16 + quarter-final workload before the semifinal","textChars":57,"textLines":1,"bbox":[64,685,900,18]}
+{"kind":"textbox","id":"sh/1gfalcfm","slide":6,"text":"06 / 12","textPreview":"06 / 12","textChars":7,"textLines":1,"bbox":[1130,42,80,24]}
+{"kind":"notes","id":"nt/pomm27","slide":6,"text":""}
+{"kind":"slide","id":"sl/i590q6","slide":7,"title":"KNOCKOUT INTENSITY","textShapes":11}
+{"kind":"textbox","id":"sh/qxwnipwb","slide":7,"text":"KNOCKOUT INTENSITY","textPreview":"KNOCKOUT INTENSITY","textChars":18,"textLines":1,"bbox":[64,42,620,24]}
+{"kind":"textbox","id":"sh/d0n6dkvm","slide":7,"text":"Matches are getting more open as the field narrows.","textPreview":"Matches are getting more open as the field narrows.","textChars":51,"textLines":1,"bbox":[64,76,930,80]}
+{"kind":"shape","id":"sh/cze5kfe1","slide":7,"bbox":[64,160,868,470]}
+{"kind":"shape","id":"sh/y1wn6pw7","slide":7,"bbox":[970,178,6,400]}
+{"kind":"textbox","id":"sh/lo76h4vy","slide":7,"text":"2.62","textPreview":"2.62","textChars":4,"textLines":1,"bbox":[1000,184,200,54]}
+{"kind":"textbox","id":"sh/0ne58zed","slide":7,"text":"Round of 32\naverage goals","textPreview":"Round of 32 | average goals","textChars":25,"textLines":2,"bbox":[1000,238,200,48]}
+{"kind":"textbox","id":"sh/nqpojudo","slide":7,"text":"2.88","textPreview":"2.88","textChars":4,"textLines":1,"bbox":[1000,320,200,54]}
+{"kind":"textbox","id":"sh/mpgna9w3","slide":7,"text":"Round of 16\naverage goals","textPreview":"Round of 16 | average goals","textChars":25,"textLines":2,"bbox":[1000,374,200,48]}
+{"kind":"textbox","id":"sh/4vyh03eh","slide":7,"text":"3.00","textPreview":"3.00","textChars":4,"textLines":1,"bbox":[1000,456,200,54]}
+{"kind":"textbox","id":"sh/5wry98f2","slide":7,"text":"Quarter-finals\naverage goals","textPreview":"Quarter-finals | average goals","textChars":28,"textLines":2,"bbox":[1000,510,200,48]}
+{"kind":"textbox","id":"sh/itgzytwr","slide":7,"text":"Quarter-final goals exceeded xG: 3.00 vs 2.49. Finishing and match variance are rising.","textPreview":"Quarter-final goals exceeded xG: 3.00 vs 2.49. Finishing and match variance are rising.","textChars":87,"textLines":1,"bbox":[1000,582,200,66]}
+{"kind":"shape","id":"sh/jupg7yxw","slide":7,"bbox":[64,675,1152,1]}
+{"kind":"textbox","id":"sh/szih4net","slide":7,"text":"Completed knockout matches • Unique matches used as the denominator","textPreview":"Completed knockout matches • Unique matches used as the denominator","textChars":67,"textLines":1,"bbox":[64,685,900,18]}
+{"kind":"textbox","id":"sh/t0ridsfe","slide":7,"text":"07 / 12","textPreview":"07 / 12","textChars":7,"textLines":1,"bbox":[1130,42,80,24]}
+{"kind":"image","id":"im/6p8n29sz","slide":7,"name":"","geometry":"rect","alt":"Average knockout goals and expected goals per match by stage","bbox":[78,174,840,442]}
+{"kind":"notes","id":"nt/i590q6","slide":7,"text":""}
+{"kind":"slide","id":"sl/niebbd","slide":8,"title":"SCORING TIMING","textShapes":10}
+{"kind":"textbox","id":"sh/mpobil0v","slide":8,"text":"SCORING TIMING","textPreview":"SCORING TIMING","textChars":14,"textLines":1,"bbox":[64,42,620,24]}
+{"kind":"textbox","id":"sh/9cfud0z6","slide":8,"text":"Argentina’s knockout edge arrives after 90 minutes.","textPreview":"Argentina’s knockout edge arrives after 90 minutes.","textChars":51,"textLines":1,"bbox":[64,76,940,80]}
+{"kind":"shape","id":"sh/8r6tkvyl","slide":8,"bbox":[64,160,874,470]}
+{"kind":"shape","id":"sh/yl4bel0j","slide":8,"bbox":[976,182,6,396]}
+{"kind":"textbox","id":"sh/lofu9gza","slide":8,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[1008,184,190,64]}
+{"kind":"textbox","id":"sh/knmtgbip","slide":8,"text":"Argentina goals\nafter 90 minutes","textPreview":"Argentina goals | after 90 minutes","textChars":32,"textLines":2,"bbox":[1008,246,190,66]}
+{"kind":"shape","id":"sh/jihcjah8","slide":8,"bbox":[1008,340,188,1]}
+{"kind":"textbox","id":"sh/ih8bq5gn","slide":8,"text":"France and Spain","textPreview":"France and Spain","textChars":16,"textLines":1,"bbox":[1008,366,190,28]}
+{"kind":"textbox","id":"sh/sji9cz21","slide":8,"text":"Both produce most of their knockout goals after halftime.","textPreview":"Both produce most of their knockout goals after halftime.","textChars":57,"textLines":1,"bbox":[1008,404,190,82]}
+{"kind":"textbox","id":"sh/dkra543m","slide":8,"text":"England","textPreview":"England","textChars":7,"textLines":1,"bbox":[1008,518,190,28]}
+{"kind":"textbox","id":"sh/qx0rapkv","slide":8,"text":"The most balanced scoring spread across match phases.","textPreview":"The most balanced scoring spread across match phases.","textChars":53,"textLines":1,"bbox":[1008,552,190,62]}
+{"kind":"shape","id":"sh/ry9s3ulg","slide":8,"bbox":[64,675,1152,1]}
+{"kind":"textbox","id":"sh/4vy98z2p","slide":8,"text":"Round of 32 through quarter-finals • Shootout goals excluded","textPreview":"Round of 32 through quarter-finals • Shootout goals excluded","textChars":60,"textLines":1,"bbox":[64,685,900,18]}
+{"kind":"textbox","id":"sh/5w7a143a","slide":8,"text":"08 / 12","textPreview":"08 / 12","textChars":7,"textLines":1,"bbox":[1130,42,80,24]}
+{"kind":"image","id":"im/ipgfm94b","slide":8,"name":"","geometry":"rect","alt":"Knockout goals by match-minute window for the four semifinalists","bbox":[78,174,846,442]}
+{"kind":"notes","id":"nt/niebbd","slide":8,"text":""}
+{"kind":"slide","id":"sl/qe32ny","slide":9,"title":"PLAYERS TO WATCH","textShapes":10}
+{"kind":"textbox","id":"sh/wbypc3y5","slide":9,"text":"PLAYERS TO WATCH","textPreview":"PLAYERS TO WATCH","textChars":16,"textLines":1,"bbox":[64,42,620,24]}
+{"kind":"textbox","id":"sh/bqpo3yhk","slide":9,"text":"Mbappé and Messi lead the attacking field.","textPreview":"Mbappé and Messi lead the attacking field.","textChars":42,"textLines":1,"bbox":[64,76,900,80]}
+{"kind":"shape","id":"sh/apw7atgf","slide":9,"bbox":[64,156,902,486]}
+{"kind":"shape","id":"sh/onep8jy9","slide":9,"bbox":[1002,174,6,438]}
+{"kind":"textbox","id":"sh/nm5ozyho","slide":9,"text":"1.91","textPreview":"1.91","textChars":4,"textLines":1,"bbox":[1030,180,180,54]}
+{"kind":"textbox","id":"sh/mlw76tg3","slide":9,"text":"Kylian Mbappé\ngoal involvements / 90","textPreview":"Kylian Mbappé | goal involvements / 90","textChars":36,"textLines":2,"bbox":[1030,234,180,48]}
+{"kind":"textbox","id":"sh/tkrqdszy","slide":9,"text":"1.69","textPreview":"1.69","textChars":4,"textLines":1,"bbox":[1030,316,180,54]}
+{"kind":"textbox","id":"sh/sjipknyd","slide":9,"text":"Lionel Messi\ngoal involvements / 90","textPreview":"Lionel Messi | goal involvements / 90","textChars":35,"textLines":2,"bbox":[1030,370,180,48]}
+{"kind":"textbox","id":"sh/ypovu183","slide":9,"text":"Dembélé (1.36) and Bellingham (1.22) add both goals and assists.","textPreview":"Dembélé (1.36) and Bellingham (1.22) add both goals and assists.","textChars":64,"textLines":1,"bbox":[1030,468,180,70]}
+{"kind":"textbox","id":"sh/zqxw36po","slide":9,"text":"The 270-minute filter prevents short substitute appearances from dominating the ranking.","textPreview":"The 270-minute filter prevents short substitute appearances from dominating the ranking.","textChars":88,"textLines":1,"bbox":[1030,554,180,62]}
+{"kind":"shape","id":"sh/kr6dwr6t","slide":9,"bbox":[64,675,1152,1]}
+{"kind":"textbox","id":"sh/lsfe5w7e","slide":9,"text":"Minimum 270 minutes • Goal involvement = goals + assists","textPreview":"Minimum 270 minutes • Goal involvement = goals + assists","textChars":56,"textLines":1,"bbox":[64,685,900,18]}
+{"kind":"textbox","id":"sh/ql4vqh8r","slide":9,"text":"09 / 12","textPreview":"09 / 12","textChars":7,"textLines":1,"bbox":[1130,42,80,24]}
+{"kind":"image","id":"im/s72h0zih","slide":9,"name":"","geometry":"rect","alt":"Semifinal attacking leaders ranked by goal involvements per 90 minutes","bbox":[78,170,874,458]}
+{"kind":"notes","id":"nt/qe32ny","slide":9,"text":""}
+{"kind":"slide","id":"sl/xuocni","slide":10,"title":"FINISHING","textShapes":12}
+{"kind":"textbox","id":"sh/6pk3m18f","slide":10,"text":"FINISHING","textPreview":"FINISHING","textChars":9,"textLines":1,"bbox":[64,42,620,24]}
+{"kind":"textbox","id":"sh/tsv2hgrq","slide":10,"text":"The leading scorers are beating their chance quality.","textPreview":"The leading scorers are beating their chance quality.","textChars":53,"textLines":1,"bbox":[64,76,930,80]}
+{"kind":"shape","id":"sh/8rmlobq5","slide":10,"bbox":[64,160,870,470]}
+{"kind":"textbox","id":"sh/ylk3ih83","slide":10,"text":"GOALS / 90 ABOVE xG","textPreview":"GOALS / 90 ABOVE xG","textChars":19,"textLines":1,"bbox":[976,178,220,24]}
+{"kind":"textbox","id":"sh/lob2dwru","slide":10,"text":"+0.73","textPreview":"+0.73","textChars":5,"textLines":1,"bbox":[976,218,220,54]}
+{"kind":"textbox","id":"sh/kn2lkrq9","slide":10,"text":"Ousmane Dembélé","textPreview":"Ousmane Dembélé","textChars":15,"textLines":1,"bbox":[976,272,220,48]}
+{"kind":"textbox","id":"sh/3ixknq9s","slide":10,"text":"+0.51","textPreview":"+0.51","textChars":5,"textLines":1,"bbox":[976,350,220,54]}
+{"kind":"textbox","id":"sh/ih43ul87","slide":10,"text":"Kylian Mbappé","textPreview":"Kylian Mbappé","textChars":13,"textLines":1,"bbox":[976,404,220,48]}
+{"kind":"textbox","id":"sh/43a5oz29","slide":10,"text":"+0.51","textPreview":"+0.51","textChars":5,"textLines":1,"bbox":[976,482,220,54]}
+{"kind":"textbox","id":"sh/54j6x4ju","slide":10,"text":"Lionel Messi","textPreview":"Lionel Messi","textChars":12,"textLines":1,"bbox":[976,536,220,48]}
+{"kind":"textbox","id":"sh/i18nmpk3","slide":10,"text":"Olise and Saka are creator-led: assists matter even when the goal column is empty.","textPreview":"Olise and Saka are creator-led: assists matter even when the goal column is empty.","textChars":82,"textLines":1,"bbox":[976,608,220,42]}
+{"kind":"shape","id":"sh/3214vu1o","slide":10,"bbox":[64,675,1152,1]}
+{"kind":"textbox","id":"sh/gzq5kz2d","slide":10,"text":"Bubble size represents minutes • Above the diagonal means finishing above xG","textPreview":"Bubble size represents minutes • Above the diagonal means finishing above xG","textChars":76,"textLines":1,"bbox":[64,685,900,18]}
+{"kind":"textbox","id":"sh/h0zmt4jy","slide":10,"text":"10 / 12","textPreview":"10 / 12","textChars":7,"textLines":1,"bbox":[1130,42,80,24]}
+{"kind":"image","id":"im/el4rilgz","slide":10,"name":"","geometry":"rect","alt":"Goals per 90 versus expected goals per 90 for semifinal attacking leaders","bbox":[78,174,842,442]}
+{"kind":"notes","id":"nt/xuocni","slide":10,"text":""}
+{"kind":"slide","id":"sl/yrqmi9","slide":11,"title":"THE SEMIFINAL READ","textShapes":13}
+{"kind":"textbox","id":"sh/vylkzuxk","slide":11,"text":"THE SEMIFINAL READ","textPreview":"THE SEMIFINAL READ","textChars":18,"textLines":1,"bbox":[64,48,500,22]}
+{"kind":"textbox","id":"sh/wzu1sze5","slide":11,"text":"One tie is balanced.\nThe other has a clearer edge.","textPreview":"One tie is balanced. | The other has a clearer edge.","textChars":50,"textLines":2,"bbox":[64,92,760,118]}
+{"kind":"textbox","id":"sh/x03214fq","slide":11,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[64,258,64,36]}
+{"kind":"textbox","id":"sh/mtsjmpw3","slide":11,"text":"France × Spain","textPreview":"France × Spain","textChars":14,"textLines":1,"bbox":[154,258,350,36]}
+{"kind":"textbox","id":"sh/nulkvux8","slide":11,"text":"No clean favorite. Spain’s defensive control meets France’s stronger actual scoring output.","textPreview":"No clean favorite. Spain’s defensive control meets France’s stronger actual scoring output.","textChars":91,"textLines":1,"bbox":[530,258,650,64]}
+{"kind":"shape","id":"sh/8vu1ofet","slide":11,"bbox":[64,346,1116,1]}
+{"kind":"textbox","id":"sh/9w32xkfe","slide":11,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[64,386,64,36]}
+{"kind":"textbox","id":"sh/e5sji5gr","slide":11,"text":"England × Argentina","textPreview":"England × Argentina","textChars":19,"textLines":1,"bbox":[154,386,350,36]}
+{"kind":"textbox","id":"sh/z61kraxc","slide":11,"text":"Argentina carries the stronger xG balance and higher goal output into the matchup.","textPreview":"Argentina carries the stronger xG balance and higher goal output into the matchup.","textChars":82,"textLines":1,"bbox":[530,386,650,64]}
+{"kind":"shape","id":"sh/7utkbql0","slide":11,"bbox":[64,474,1116,1]}
+{"kind":"textbox","id":"sh/6tkj2l4f","slide":11,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[64,514,64,36]}
+{"kind":"textbox","id":"sh/twb2d036","slide":11,"text":"If it runs late","textPreview":"If it runs late","textChars":15,"textLines":1,"bbox":[154,514,350,36]}
+{"kind":"textbox","id":"sh/8v214vml","slide":11,"text":"Argentina has proved dangerous in extra time, but enters with the shortest recovery window.","textPreview":"Argentina has proved dangerous in extra time, but enters with the shortest recovery window.","textChars":91,"textLines":1,"bbox":[530,514,650,64]}
+{"kind":"shape","id":"sh/vytkfqlc","slide":11,"bbox":[64,602,1116,1]}
+{"kind":"textbox","id":"sh/uxkj6l4r","slide":11,"text":"Use the data as a lens—not a score prediction.","textPreview":"Use the data as a lens—not a score prediction.","textChars":46,"textLines":1,"bbox":[64,650,700,28]}
+{"kind":"textbox","id":"sh/h0v2h032","slide":11,"text":"11 / 12","textPreview":"11 / 12","textChars":7,"textLines":1,"bbox":[1130,42,80,24]}
+{"kind":"notes","id":"nt/yrqmi9","slide":11,"text":""}
+{"kind":"slide","id":"sl/47q33i","slide":12,"title":"THANK YOU","textShapes":10}
+{"kind":"shape","id":"sh/xgnihg7a","slide":12,"bbox":[0,0,26,720]}
+{"kind":"textbox","id":"sh/adwjml8j","slide":12,"text":"THANK YOU","textPreview":"THANK YOU","textChars":9,"textLines":1,"bbox":[72,62,300,24]}
+{"kind":"textbox","id":"sh/ve50fqp4","slide":12,"text":"Keep exploring.","textPreview":"Keep exploring.","textChars":15,"textLines":1,"bbox":[72,112,610,72]}
+{"kind":"textbox","id":"sh/kje1svql","slide":12,"text":"Visit Hans’ portfolio and chat with Dio about this analysis, other projects, or collaboration ideas.","textPreview":"Visit Hans’ portfolio and chat with Dio about this analysis, other projects, or collaboration ideas.","textChars":100,"textLines":1,"bbox":[72,206,570,106]}
+{"kind":"shape","id":"sh/5knil076","slide":12,"bbox":[72,346,542,4]}
+{"kind":"textbox","id":"sh/ihwjql8v","slide":12,"text":"www.dhans.vercel.app","textPreview":"www.dhans.vercel.app","textChars":20,"textLines":1,"bbox":[72,378,520,48]}
+{"kind":"textbox","id":"sh/ji50jqpg","slide":12,"text":"Dean Hans Felandio Setiadi Saputra","textPreview":"Dean Hans Felandio Setiadi Saputra","textChars":34,"textLines":1,"bbox":[72,476,520,30]}
+{"kind":"textbox","id":"sh/sny1wf6x","slide":12,"text":"inbox.dhans@gmail.com\nlinkedin.com/in/d-hans\ngithub.com/HanCreation","textPreview":"inbox.dhans@gmail.com | linkedin.com/in/d-hans | github.com/HanCreation","textChars":67,"textLines":3,"bbox":[72,520,500,98]}
+{"kind":"shape","id":"sh/t872p07i","slide":12,"bbox":[714,0,566,720]}
+{"kind":"shape","id":"sh/x8zyx4ve","slide":12,"bbox":[838,94,318,318]}
+{"kind":"textbox","id":"sh/b6hgvud8","slide":12,"text":"SCAN TO EXPLORE","textPreview":"SCAN TO EXPLORE","textChars":15,"textLines":1,"bbox":[798,462,400,36]}
+{"kind":"textbox","id":"sh/a58z2pwn","slide":12,"text":"Open the portfolio, chat with Dio, or ask for a project breakdown.","textPreview":"Open the portfolio, chat with Dio, or ask for a project breakdown.","textChars":66,"textLines":1,"bbox":[804,512,388,72]}
+{"kind":"textbox","id":"sh/lwjy14va","slide":12,"text":"Dio is Hans’ AI assistant.","textPreview":"Dio is Hans’ AI assistant.","textChars":26,"textLines":1,"bbox":[804,612,388,28]}
+{"kind":"textbox","id":"sh/kbqh8ze5","slide":12,"text":"12 / 12","textPreview":"12 / 12","textChars":7,"textLines":1,"bbox":[1130,42,80,24]}
+{"kind":"image","id":"im/7epc3u58","slide":12,"name":"","geometry":"rect","alt":"QR code to Hans' portfolio website","bbox":[848,104,298,298]}
+{"kind":"notes","id":"nt/47q33i","slide":12,"text":""}
